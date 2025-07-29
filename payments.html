@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>v7v7 Payments - Fast bKash, Nagad & USDT Withdrawals | Secure Banking</title>
+    <meta name="description" content="Make lightning-fast deposits and withdrawals at v7v7 using bKash, Nagad, Rocket, and USDT. Enjoy secure, encrypted transactions with payouts processed in under 90 seconds. Trusted by players across Bangladesh, v7v7 offers hassle-free financial operations with maximum transparency, no hidden fees, and support for local currency – ensuring a smooth gaming experience 24/7.">
+    <meta name="keywords" content="casino withdrawal Bangladesh, bKash deposit casino, Nagad betting site, Rocket casino payment, USDT crypto casino, v7v7 secure transactions, fast casino payouts, Bangladesh online payment casino, verify KYC casino, mobile payments casino BD">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="payments.css">
+</head>
+<body>
+    <!-- Exchange Rate Bar -->
+    <div class="exchange-bar">
+        <div class="exchange-container">
+            <div class="exchange-rates">
+                <span class="rate-item"><i class="fas fa-chart-line"></i> USD/BDT: <span id="usd-rate">112.45</span></span>
+                <span class="rate-item"><i class="fas fa-euro-sign"></i> EUR/BDT: <span id="eur-rate">118.32</span></span>
+                <span class="rate-item"><i class="fas fa-pound-sign"></i> GBP/BDT: <span id="gbp-rate">140.75</span></span>
+            </div>
+            <div class="winner-notification">
+                <i class="fas fa-trophy"></i>
+                <span id="winner-text">Ahmed just won ৳35,000 on Dragon Queen Megaways!</span>
+            </div>
+            <div class="header-buttons">
+                <a href="https://negolous.com/KMzgndRv" class="btn btn-gold"><i class="fas fa-gift"></i> Free Money!</a>
+                <a href="https://negolous.com/KMzgndRv" class="btn btn-pink"><i class="fas fa-star"></i> Lucky Drive</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="images/logo.png">
+                    <span class="logo-text">v7v7</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="games.html" class="nav-link">Slot Games</a></li>
+                    <li><a href="live-casino.html" class="nav-link">Live Casino</a></li>
+                    <li><a href="bonuses.html" class="nav-link">Promotions</a></li>
+                    <li><a href="blog.html" class="nav-link">About Us</a></li>
+                    <li><a href="payments.html" class="nav-link active">Contact Us</a></li>
+                </ul>
+                <div class="auth-buttons">
+                    <a href="https://negolous.com/KMzgndRv" class="btn btn-outline">Login</a>
+                    <a href="https://negolous.com/KMzgndRv" class="btn btn-primary">Registration</a>
+                </div>
+                <div class="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Fast, Local & Secure – v7v7 Payment Solutions</h1>
+            <p>bKash, Nagad, Rocket & Crypto – Withdraw in 90 Seconds</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="content-section">
+        <div class="container">
+            <div class="welcome-content">
+                <p>v7v7 ensures every transaction is lightning-fast, fully encrypted, and tailored for Bangladeshi players.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Methods Hero Section -->
+    <section class="payment-methods-hero">
+        <div class="container">
+            <h2><i class="fas fa-credit-card"></i> Supported Payment Methods</h2>
+            <div class="payment-grid">
+                <div class="payment-method">
+                    <i class="fas fa-mobile-alt gold"></i>
+                    <h3>bKash</h3>
+                    <p>Instant mobile transfers</p>
+                    <div class="payment-status instant">
+                        <i class="fas fa-bolt"></i> Instant
+                    </div>
+                </div>
+                <div class="payment-method">
+                    <i class="fas fa-mobile blue"></i>
+                    <h3>Nagad</h3>
+                    <p>24/7 reliability</p>
+                    <div class="payment-status available">
+                        <i class="fas fa-clock"></i> 24/7 Available
+                    </div>
+                </div>
+                <div class="payment-method">
+                    <i class="fas fa-rocket pink"></i>
+                    <h3>Rocket</h3>
+                    <p>Trusted and secure</p>
+                    <div class="payment-status secure">
+                        <i class="fas fa-shield-alt"></i> Secure
+                    </div>
+                </div>
+                <div class="payment-method">
+                    <i class="fas fa-coins gold"></i>
+                    <h3>USDT (TRC20)</h3>
+                    <p>Crypto for modern players</p>
+                    <div class="payment-status global">
+                        <i class="fas fa-globe"></i> Global
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Features Section -->
+    <section class="security-section">
+        <div class="container">
+            <h2><i class="fas fa-shield-alt"></i> Security Features</h2>
+            <div class="security-features">
+                <div class="security-feature ssl">
+                    <h4 class="green">
+                        <i class="fas fa-lock"></i> SSL 256-bit Encryption
+                    </h4>
+                    <p>All transactions are protected with bank-level SSL 256-bit encryption technology, ensuring your financial data remains completely secure and private.</p>
+                </div>
+                <div class="security-feature ai">
+                    <h4 class="blue">
+                        <i class="fas fa-robot"></i> Anti-fraud AI Monitoring
+                    </h4>
+                    <p>Advanced AI systems monitor every transaction 24/7 to detect and prevent fraudulent activities, protecting both your account and financial information.</p>
+                </div>
+                <div class="security-feature license">
+                    <h4 class="gold">
+                        <i class="fas fa-certificate"></i> Curacao iGaming License
+                    </h4>
+                    <p>Full compliance with Curacao iGaming license requirements ensures all operations meet international gaming and financial standards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fast Facts Section -->
+    <section class="fast-facts-section">
+        <div class="container">
+            <h2><i class="fas fa-tachometer-alt"></i> Fast Facts</h2>
+            <div class="facts-grid">
+                <div class="fact-item minimum">
+                    <span class="fact-value green">৳50</span>
+                    <div class="fact-label">Minimum Deposit</div>
+                </div>
+                <div class="fact-item time">
+                    <span class="fact-value blue">&lt;90</span>
+                    <div class="fact-label">Seconds Withdrawal</div>
+                </div>
+                <div class="fact-item maximum">
+                    <span class="fact-value gold">৳500K</span>
+                    <div class="fact-label">Max Withdrawal/Day</div>
+                </div>
+                <div class="fact-item fees">
+                    <span class="fact-value purple">0%</span>
+                    <div class="fact-label">Hidden Fees</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Processing Tips Section -->
+    <section class="tips-section">
+        <div class="container">
+            <div class="tips-container">
+                <h2><i class="fas fa-lightbulb"></i> Tips for Faster Processing</h2>
+                <ul class="tips-list">
+                    <li>Always verify your phone & KYC for instant processing</li>
+                    <li>Use the same method for deposits and withdrawals</li>
+                    <li>Enable notifications for bonus triggers on deposits</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="process-section">
+        <div class="container">
+            <h2><i class="fas fa-info-circle"></i> How It Works</h2>
+            <div class="process-steps">
+                <div class="process-step step-1">
+                    <div class="step-header">
+                        <div class="step-number blue">1</div>
+                        <div class="step-content">
+                            <h4 class="blue">Choose Payment Method</h4>
+                            <p>Select from bKash, Nagad, Rocket, or USDT based on your preference</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="process-step step-2">
+                    <div class="step-header">
+                        <div class="step-number purple">2</div>
+                        <div class="step-content">
+                            <h4 class="purple">Enter Amount & Details</h4>
+                            <p>Enter the transaction amount and your payment details securely</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="process-step step-3">
+                    <div class="step-header">
+                        <div class="step-number gold">3</div>
+                        <div class="step-content">
+                            <h4 class="gold">Instant Processing</h4>
+                            <p>Your transaction is processed instantly and funds are available immediately</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Withdrawal Calculator Section -->
+    <section class="calculator-section">
+        <div class="container">
+            <h2><i class="fas fa-calculator"></i> Withdrawal Time Calculator</h2>
+            <div class="calculator-wrapper">
+                <h4>Estimate Your Processing Time</h4>
+                <div class="calculator-form">
+                    <div class="form-group">
+                        <label>Withdrawal Amount (৳)</label>
+                        <input type="number" id="withdrawalAmount" placeholder="Enter amount">
+                    </div>
+                    <div class="form-group">
+                        <label>Payment Method</label>
+                        <select id="paymentMethod">
+                            <option value="bkash">bKash</option>
+                            <option value="nagad">Nagad</option>
+                            <option value="rocket">Rocket</option>
+                            <option value="usdt">USDT</option>
+                        </select>
+                    </div>
+                    <a href="https://negolous.com/KMzgndRv" class="calculator-btn">
+                        <i class="fas fa-clock"></i> Calculate Time
+                    </a>
+                    <div id="withdrawalResult" class="withdrawal-result">
+                        <h4>Processing Estimate:</h4>
+                        <div class="result-grid">
+                            <div class="result-item">
+                                <div class="result-amount" id="processingTime">0 sec</div>
+                                <div class="result-label">Processing Time</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-amount" id="totalFees">৳0</div>
+                                <div class="result-label">Total Fees</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-amount" id="netAmount">৳0</div>
+                                <div class="result-label">Net Amount</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section class="support-section">
+        <div class="container">
+            <h2><i class="fas fa-headset"></i> 24/7 Payment Support</h2>
+            <div class="support-grid">
+                <div class="support-item chat">
+                    <i class="fas fa-comments blue"></i>
+                    <h4>Live Chat</h4>
+                    <p>Get instant help with payment issues</p>
+                    <a href="https://negolous.com/KMzgndRv" class="btn btn-blue">
+                        <i class="fas fa-comment"></i> Start Chat
+                    </a>
+                </div>
+                <div class="support-item email">
+                    <i class="fas fa-envelope purple"></i>
+                    <h4>Email Support</h4>
+                    <p>Detailed assistance for complex queries</p>
+                    <a href="https://negolous.com/KMzgndRv" class="btn btn-purple">
+                        <i class="fas fa-envelope"></i> Send Email
+                    </a>
+                </div>
+                <div class="support-item phone">
+                    <i class="fas fa-phone gold"></i>
+                    <h4>Phone Support</h4>
+                    <p>Direct contact for urgent matters</p>
+                    <a href="https://negolous.com/KMzgndRv" class="btn btn-gold">
+                        <i class="fas fa-phone"></i> Call Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ready Section -->
+    <section class="ready-payments-section">
+        <div class="container">
+            <h2>Ready to Get Started?</h2>
+            <div class="cta-buttons">
+                <a href="https://negolous.com/KMzgndRv" class="btn btn-blue btn-large">
+                    <i class="fas fa-plus"></i> Deposit Now
+                </a>
+                <a href="https://negolous.com/KMzgndRv" class="btn btn-purple btn-large">
+                    <i class="fas fa-check-circle"></i> Verify Your Account
+                </a>
+                <a href="https://negolous.com/KMzgndRv" class="btn btn-gold btn-large">
+                    <i class="fas fa-money-bill-wave"></i> Withdraw Instantly
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Step into the thrilling world of v7v7, Bangladesh's premier online casino</h4>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 v7v7 Casino. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-buttons">
+        <a href="https://negolous.com/KMzgndRv" class="floating-btn btn-register">
+            <i class="fas fa-user-plus"></i>
+            <span>Register</span>
+        </a>
+        <a href="https://negolous.com/KMzgndRv" class="floating-btn btn-login">
+            <i class="fas fa-sign-in-alt"></i>
+            <span>Login</span>
+        </a>
+        <a href="https://negolous.com/KMzgndRv" class="floating-btn btn-bonus">
+            <i class="fas fa-gift"></i>
+            <span>Bonus</span>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        function calculateWithdrawal() {
+            const amount = parseFloat(document.getElementById('withdrawalAmount').value);
+            const method = document.getElementById('paymentMethod').value;
+            
+            if (isNaN(amount) || amount < 50) {
+                alert('Please enter a valid withdrawal amount (minimum ৳50)');
+                return;
+            }
+            
+            let processingTime = '< 90 seconds';
+            let fees = 0;
+            
+            switch(method) {
+                case 'bkash':
+                case 'nagad':
+                case 'rocket':
+                    processingTime = '< 90 seconds';
+                    fees = 0;
+                    break;
+                case 'usdt':
+                    processingTime = '< 60 seconds';
+                    fees = 0;
+                    break;
+            }
+            
+            const netAmount = amount - fees;
+            
+            document.getElementById('processingTime').textContent = processingTime;
+            document.getElementById('totalFees').textContent = '৳' + fees;
+            document.getElementById('netAmount').textContent = '৳' + netAmount.toLocaleString();
+            document.getElementById('withdrawalResult').style.display = 'block';
+        }
+    </script>
+</body>
+</html> 
